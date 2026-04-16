@@ -1,6 +1,3 @@
-const { collection, addDoc, getDocs, deleteDoc, doc } = window.firebaseFns;
-const db = window.db;
-
 const buttons = document.querySelectorAll(".navbtn");
 const addBtn = document.getElementById('addBtn');
 const taskInput = document.getElementById('taskInput');
@@ -139,28 +136,3 @@ loadTasks();
 
 // initialisation firebase
 
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
-
-// Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
-const firebaseConfig = {
-  apiKey: "AIzaSyBTvfu_dUJIkVXjmdSC_lBnc147dVgzxiQ",
-  authDomain: "to-do-8282b.firebaseapp.com",
-  projectId: "to-do-8282b",
-  storageBucket: "to-do-8282b.firebasestorage.app",
-  messagingSenderId: "91669414811",
-  appId: "1:91669414811:web:4defaf0bddce7152dc973e",
-  measurementId: "G-X572X484K4"
-};
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
-
-export default app;
-
-console.log("firebase initialized");
